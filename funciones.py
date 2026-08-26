@@ -56,7 +56,6 @@ def calcular_puntaje(hogar):
 
     if hogar["ingreso_mensual"] < 1000000:
         puntaje += 2
-
     elif hogar["ingreso_mensual"] <= 2000000:
         puntaje += 1
 
@@ -77,13 +76,10 @@ def calcular_puntaje(hogar):
 def clasificar_prioridad(puntaje):
     if puntaje <= 2:
         return "Baja"
-
     elif puntaje <= 4:
         return "Media"
-
     elif puntaje <= 6:
         return "Alta"
-
     else:
         return "Urgente"
 
@@ -114,8 +110,11 @@ def registrar_entregas(hogares):
                 hogar["entregado"] = False
 
         else:
-            print("\nEl hogar de", hogar["responsable"],
-                  "no es válido y no puede recibir el paquete.")
+            print(
+                "\nEl hogar de",
+                hogar["responsable"],
+                "no es válido y no puede recibir el paquete."
+            )
 
     return hogares
 
@@ -139,13 +138,10 @@ def generar_resumen(hogares):
 
             if prioridad == "Baja":
                 baja += 1
-
             elif prioridad == "Media":
                 media += 1
-
             elif prioridad == "Alta":
                 alta += 1
-
             elif prioridad == "Urgente":
                 urgente += 1
 
