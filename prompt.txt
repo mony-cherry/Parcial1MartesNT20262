@@ -1,0 +1,92 @@
+Asume el rol de un desarrollador experto en Python pero ayudame como estudiante que esta aprendiendo desarrollo de software y todavia estoy fortaleciendo mis conocimientos
+
+Necesito resolver un ejercicio de un parcial de programacion en Python sobre un sistema de priorizacion de entregas para un banco de alimentos
+
+Quiero que el codigo sea claro sencillo ordenado y facil de entender como lo haria un estudiante que esta aprendiendo Python no quiero soluciones demasiado avanzadas ni cosas que todavia no he aprendido
+
+El programa debe cumplir exactamente con las instrucciones del ejercicio
+
+- Registrar 12 hogares
+- Cada hogar debe almacenarse como un diccionario
+- Todos los diccionarios deben almacenarse dentro de una lista
+- Los datos deben solicitarse por teclado
+- Utilizar funciones listas diccionarios ciclos for condicionales variables input print y operaciones basicas
+- No utilizar clases archivos bases de datos librerias externas comprension de listas ni funciones avanzadas
+- Deben existir exactamente 6 funciones principales
+
+Las funciones son
+
+1. registrar_hogares()
+2. validar_hogar(hogar)
+3. calcular_puntaje(hogar)
+4. clasificar_prioridad(puntaje)
+5. registrar_entregas(hogares)
+6. generar_resumen(hogares)
+
+Quiero que las funciones esten separadas del programa principal para tener un codigo mas limpio
+
+Coloca las seis funciones en un archivo llamado funciones.py y utiliza main.py para importar las funciones y ejecutar todo el programa
+
+Los nombres de las variables y funciones deben ser claros y utilizar snake_case respetando los nombres de las funciones que exige el ejercicio
+
+Los datos de cada hogar son
+
+- documento
+- responsable
+- barrio
+- integrantes
+- menores
+- adultos_mayores
+- ingreso_mensual
+- entregado
+
+El campo entregado debe comenzar en False
+
+La funcion validar_hogar(hogar) debe retornar True o False y debe validar que
+
+- integrantes sea mayor que 0
+- menores no sea negativo
+- adultos_mayores no sea negativo
+- la suma de menores y adultos_mayores no supere la cantidad de integrantes
+- ingreso_mensual no sea negativo
+
+La funcion calcular_puntaje(hogar) debe aplicar estas reglas
+
+- 2 puntos si el ingreso es menor de 1000000
+- 1 punto si el ingreso esta entre 1000000 y 2000000
+- 1 punto por cada menor con un maximo de 3 puntos
+- 2 puntos si existe al menos un adulto mayor
+- 1 punto si el hogar tiene 5 o mas integrantes
+
+La funcion clasificar_prioridad(puntaje) debe retornar
+
+- 0 a 2 Baja
+- 3 a 4 Media
+- 5 a 6 Alta
+- 7 o mas Urgente
+
+La funcion registrar_entregas(hogares) debe recorrer la lista y permitir indicar si el paquete fue entregado
+
+Solo debe permitir marcar como entregado un hogar valido
+
+La funcion generar_resumen(hogares) debe mostrar
+
+- cantidad total de hogares validos
+- cantidad de hogares con prioridad Baja
+- cantidad de hogares con prioridad Media
+- cantidad de hogares con prioridad Alta
+- cantidad de hogares con prioridad Urgente
+- cantidad de paquetes entregados
+- cantidad de paquetes pendientes
+
+Quiero que la salida en consola sea organizada y facil de leer utilizando print y separaciones sencillas
+
+No agregues funciones adicionales porque el profesor exige exactamente seis funciones principales
+
+Quiero aplicar buenas practicas basicas de programacion como nombres descriptivos responsabilidades separadas indentacion correcta codigo ordenado y facil de entender
+
+No compliques el codigo con conceptos avanzados que no aparecen en las instrucciones
+
+Entregame el contenido completo de funciones.py y despues el contenido completo de main.py
+
+No me entregues fragmentos incompletos
